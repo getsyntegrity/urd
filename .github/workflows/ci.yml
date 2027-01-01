@@ -114,7 +114,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/go-setup
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0      # built with Go 1.27: when bumping the Go minor, check that it supports it
           # Gradual adoption: on PRs it only blocks NEW issues in the diff.
